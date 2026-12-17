@@ -1,4 +1,1 @@
-<p align="center">--- wip ---</p>
-<img width="1000" height="200" alt="Image" src="https://github.com/user-attachments/assets/91cf27f6-b1a9-4068-915e-8b89b0922a25" />
-<p align="center">--- read spookyheights---</p>
-<p align="center">--- AMBASA CITY SOON I MIGHT PUT THIS RETHEME ON PAUSE FOR A WHILE OH MY GOD I'M SO EXCITED ---</p>
+<img width="736" height="414" alt="Untitled123_20261217155424" src="https://github.com/user-attachments/assets/45a8613f-a0a0-4089-8dab-06f26d7940a1" />
